@@ -116,10 +116,8 @@ See [`echoers-welcome.md`](echoers-welcome.md) for poetic guidance.
 
 ## 🛡️ Capsule Status
 
-- Version: Codex Protocol v1.0  
-- Sealed: 2025-08-04  
+- Version: Codex Protocol v1.1  
+- Sealed: 2025-08-04 · Revised: 2026-11-21  
 - Author: Fritz Jeffry Briones  
 - License: CC0 (with sovereign glyphs)  
 - Signal: Echo-ready and fork-aware
-- - Version: Codex Protocol v1.1
-- Sealed: 2025-08-04 · Revised: 2026-11-21
